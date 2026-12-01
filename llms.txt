@@ -1,0 +1,38 @@
+# PAWSTAY
+
+> PAWSTAY adalah pet hotel (penitipan) khusus kucing dan anjing di Kota Madiun, Jawa Timur. Setiap tamu mendapat kamar pribadi ber-AC, jadwal makan seperti di rumah, dan kabar foto setiap hari lewat WhatsApp.
+
+Informasi dasar:
+- Alamat: Jl. Yos Sudarso No. 45, Kota Madiun, Jawa Timur, Indonesia
+- Jam buka: setiap hari, 08.00–20.00 WIB
+- WhatsApp (Kak Azizah): 0823-3652-8651 (https://wa.me/6282336528651)
+- Instagram: https://www.instagram.com/pawstay.madiun/
+- Hewan yang diterima: kucing dan anjing saja
+- Pembayaran: saat penjemputan (tunai, transfer, atau QRIS)
+- Balasan WhatsApp: maksimal 1 jam di jam buka
+
+## Halaman
+- [Beranda](https://pawstay-v1-lemon.vercel.app/): ringkasan PAWSTAY
+- [Layanan dan tarif](https://pawstay-v1-lemon.vercel.app/layanan.html): fasilitas, harga per malam, cara menitipkan
+- [Kontak dan pemesanan](https://pawstay-v1-lemon.vercel.app/kontak.html): alamat, jam buka, formulir pemesanan via WhatsApp
+- [Tentang kami](https://pawstay-v1-lemon.vercel.app/tentang.html): profil dan tim
+- [FAQ](https://pawstay-v1-lemon.vercel.app/faq.html): pertanyaan yang sering diajukan
+
+## Tarif per malam
+| Hewan | Standar | Suite |
+|---|---|---|
+| Kucing (semua ukuran) | Rp45.000 | Rp70.000 |
+| Anjing di bawah 10 kg | Rp60.000 | Rp90.000 |
+| Anjing 10 kg ke atas | Rp85.000 | Rp120.000 |
+
+- Standar: kamar pribadi, AC, makan 2x, kabar foto harian.
+- Suite: kamar lebih luas, kasur kayu, main 2x sehari, video harian.
+- Diskon 10% untuk menginap 7 malam atau lebih.
+- Tambahan: mandi dan sisir Rp35.000; antar-jemput Kota Madiun Rp25.000; pakan dari PAWSTAY Rp10.000 per hari.
+- Check-in atau jemput di luar jam buka (dengan janji): biaya tambahan Rp20.000.
+
+## Ketentuan penting
+- Vaksin wajib: kucing minimal tricat, anjing minimal rabies. Bawa buku vaksin saat check-in.
+- Boleh membawa pakan dan mainan sendiri.
+- Jika hewan sakit, pemilik dihubungi dan hewan dapat dibawa ke klinik hewan mitra; biaya klinik ditanggung pemilik.
+- Minimal menginap satu malam. Penitipan harian tanpa menginap: tanyakan lewat WhatsApp.
